@@ -1,0 +1,43 @@
+{
+  "name": "@wedding30s/mcp",
+  "version": "1.0.0",
+  "description": "wedding30s MCP plugin for Claude Desktop, Claude Code, and Cursor",
+  "main": "dist/index.js",
+  "bin": {
+    "wedding30s-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "wedding",
+    "wedding30s",
+    "wedding-website",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "wedding30s <support@wedding30s.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wedding30s/mcp.git"
+  },
+  "homepage": "https://wedding30s.com",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

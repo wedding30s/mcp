@@ -1,5 +1,7 @@
 # @wedding30s/mcp
 
+[![wedding30s/mcp MCP server](https://glama.ai/mcp/servers/wedding30s/mcp/badges/score.svg)](https://glama.ai/mcp/servers/wedding30s/mcp)
+
 Official MCP (Model Context Protocol) plugin for [wedding30s](https://wedding30s.com). Lets AI assistants like Claude Desktop, Claude Code and Cursor draft a wedding invitation website.
 
 ## Quick Setup

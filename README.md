@@ -4,6 +4,8 @@
 
 Official MCP (Model Context Protocol) plugin for [wedding30s](https://wedding30s.com). Lets AI assistants like Claude Desktop, Claude Code and Cursor draft a wedding invitation website.
 
+Listed on [Smithery](https://smithery.ai/servers/lm-martinb/wedding30s) and [Glama](https://glama.ai/mcp/servers/wedding30s/mcp).
+
 ## Quick Setup
 
 ### Option 1: Remote URL (Recommended)
